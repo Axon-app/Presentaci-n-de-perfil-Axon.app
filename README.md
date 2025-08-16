@@ -1,5 +1,8 @@
 # Welcome to Axon.app 🚀
 
+> "Somos una empresa especializada en el desarrollo de software, aplicaciones móviles y páginas web adaptativas, enfocada en crear soluciones digitales innovadoras y escalables."<<< HEAD
+# Welcome to Axon.app 🚀
+
 > **Transforming Ideas into Intelligent Solutions**
 
 ![Axon.app Banner](https://via.placeholder.com/1200x300?text=Axon.app)
@@ -103,3 +106,7 @@ We're always excited to take on new challenges and help businesses achieve their
 © 2025 Axon.app | All Rights Reserved
 
 </div>
+=======
+# Presentaci-n-de-perfil-Axon.app
+"Somos una empresa especializada en el desarrollo de software, aplicaciones móviles y páginas web adaptativas, enfocada en crear soluciones digitales innovadoras y escalables."
+>>>>>>> 26ca0310f1857e7001ae2851029f7c3725180abe
